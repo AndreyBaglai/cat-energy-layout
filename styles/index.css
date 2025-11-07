@@ -1,0 +1,14 @@
+@import url("variables.css");
+@import url("shared.css");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-oswald);
+  background-color: var(--light-grey);
+  font-size: var(--font-basic-size);
+}

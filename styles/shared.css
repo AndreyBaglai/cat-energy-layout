@@ -1,0 +1,6 @@
+@import url("variables.css");
+
+.container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+}
