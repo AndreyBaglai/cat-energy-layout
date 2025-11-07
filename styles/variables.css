@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Arial";
+  src: url("../assets/fonts/arial-regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --basic-green: #68b738;
   --basic-green-2: #5eaa2f;
@@ -9,6 +17,7 @@
   --special-dark-grey-2: #222222;
   --status-error: #ff8282;
 
+  --font-arial: "Arial", sans-serif;
   --font-oswald: "Oswald", sans-serif;
   --font-basic-size: 16px;
 
