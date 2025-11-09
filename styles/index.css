@@ -207,6 +207,7 @@ a {
 
 .how-it-works-item {
   position: relative;
+  padding-bottom: 52px;
 }
 
 .green-square {
@@ -219,7 +220,22 @@ a {
 }
 
 .how-it-works-item-text {
+  margin-top: 31px;
+  font-family: var(--font-arial);
+  color: var(--special-dark-grey);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  position: relative;
+  z-index: 10;
 }
 
 .how-it-works-item-number {
+  z-index: 1;
+  color: var(--basic-grey);
+  font-size: 280px;
+  line-height: 280px;
+  position: absolute;
+  bottom: 0;
+  right: 6px;
 }
