@@ -193,6 +193,14 @@ a {
   text-transform: uppercase;
 }
 
+.about-weight-item-bottom a:hover + .icon-arrow {
+  transform: translateX(6px);
+}
+
+.icon-arrow {
+  transition: transform 0.3s ease;
+}
+
 .section-how-it-works {
   padding-top: 72px;
   background-color: #ffffff;
@@ -380,6 +388,7 @@ input[type="range"]::-webkit-slider-thumb {
   margin-top: -13px;
   left: 2px;
   top: 0;
+  cursor: pointer;
 }
 
 input[type="range"]::-moz-range-thumb {
@@ -393,6 +402,7 @@ input[type="range"]::-moz-range-thumb {
   margin-top: -13px;
   left: 2px;
   top: 0;
+  cursor: pointer;
 }
 
 .was,
