@@ -401,3 +401,44 @@ input[type="range"]::-moz-range-thumb {
   color: #000000;
   text-transform: uppercase;
 }
+
+.section-location {
+  max-width: var(--desktop-container-width);
+  padding: var(--desktop-container-padding);
+  background-image: url("../assets/images/location-background.png");
+  background-size: cover;
+  background-repeat: no-re;
+  margin: 0 auto;
+  height: 400px;
+  display: flex;
+  align-items: center;
+}
+
+.address-wrapper {
+  background-color: #ffffff;
+  padding: 60px 90px 74px 76px;
+  display: flex;
+  align-items: center;
+  gap: 86px;
+  max-height: 200px;
+}
+
+.invite-text {
+  font-size: 20px;
+  line-height: 21px;
+  max-width: 163px;
+  text-transform: uppercase;
+  color: #111111;
+}
+
+.address {
+  font-family: var(--font-arial);
+  font-size: 16px;
+  line-height: 20px;
+  color: var(--spacial-dark-grey);
+  max-width: 155px;
+}
+
+.address p:first-child {
+  margin-bottom: 20px;
+}
