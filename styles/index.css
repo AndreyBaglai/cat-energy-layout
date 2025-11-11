@@ -442,3 +442,22 @@ input[type="range"]::-moz-range-thumb {
 .address p:first-child {
   margin-bottom: 20px;
 }
+
+.footer {
+  background-color: var(--basic-grey);
+  padding-top: 58px;
+  padding-bottom: 58px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.social-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: 28px;
+}
