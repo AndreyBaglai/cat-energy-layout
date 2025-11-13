@@ -1,6 +1,6 @@
 @import url("variables.css");
 
-@media (max-width: 1024px) {
+@media (max-width: 1440px) {
   .header-top {
     padding-top: 24px;
   }
@@ -60,6 +60,10 @@
     display: flex;
   }
 
+  .about-weight-item-content {
+    justify-content: space-between;
+  }
+
   .about-weight-item-top {
     position: relative;
     top: 32px;
@@ -84,6 +88,24 @@
     padding-top: 50px;
   }
 
+  .slider-wrapper {
+    position: static;
+  }
+
+  .how-it-works-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 78px 54px;
+    place-content: start;
+  }
+
+  .how-it-works-item {
+    max-width: 249px;
+  }
+
+  .alive-example-title {
+    padding-top: 92px;
+  }
+
   .alive-example-content {
     flex-direction: column;
   }
@@ -94,13 +116,5 @@
 
   .alive-example-content-right {
     position: static;
-  }
-
-  .slider-wrapper {
-    position: static;
-  }
-
-  .how-it-works-content {
-    grid-template-columns: 1fr 1fr;
   }
 }

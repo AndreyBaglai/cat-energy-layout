@@ -13,9 +13,13 @@
 
 body {
   font-family: var(--font-oswald);
-  background-color: #ffffff;
+  background-color: var(--special-grey);
   font-size: var(--font-basic-size);
   font-weight: 400;
+
+  @media (max-width: 1440px) {
+    background-color: #ffffff;
+  }
 }
 
 a {
