@@ -55,6 +55,10 @@
   color: #ffffff;
 }
 
+.active.nav-list-item::after {
+  width: 100%;
+}
+
 .nav-list-item:hover::after {
   width: 100%;
 }
@@ -326,6 +330,10 @@
   transform: translateX(-50%);
 }
 
+.price-tablet {
+  display: none;
+}
+
 .price {
   margin: 0;
   color: #000000;
@@ -410,12 +418,17 @@ input[type="range"]::-moz-range-thumb {
   text-transform: uppercase;
 }
 
+.section-tablet-address {
+  display: none;
+}
+
 .section-location {
   max-width: var(--desktop-container-width);
   padding: var(--desktop-container-padding);
   background-image: url("../assets/images/location-background.png");
   background-size: cover;
-  background-repeat: no-re;
+  background-repeat: no-repeat;
+  background-position: center;
   margin: 0 auto;
   height: 400px;
   display: flex;
@@ -445,6 +458,7 @@ input[type="range"]::-moz-range-thumb {
   line-height: 20px;
   color: var(--spacial-dark-grey);
   max-width: 155px;
+  font-style: normal;
 }
 
 .address p:first-child {
