@@ -5,7 +5,13 @@
     padding-top: 24px;
   }
 
-  .header-logo {
+  .header-mobile-top,
+  .mobile-header-main-image,
+  .mobile-header-image-background {
+    display: none;
+  }
+
+  . .header-logo {
     width: 172px;
   }
 
@@ -151,7 +157,8 @@
   .image-cat-slider {
     position: relative;
     bottom: 176px;
-    left: 50px;
+    left: 50%;
+    transform: translateX(-50%);
   }
 
   .slider-wrapper {
