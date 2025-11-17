@@ -141,6 +141,7 @@
 
   .section-how-it-works {
     padding-top: 32px;
+    padding-bottom: 40px;
   }
 
   .how-it-works-content {
@@ -171,7 +172,126 @@
     display: none;
   }
 
+  .alive-example-title {
+    background-color: var(--special-grey-2);
+    padding-top: 24px;
+  }
+
+  .alive-example-content {
+    background-color: var(--special-grey-2);
+    gap: 0;
+  }
+
+  .alive-example-text {
+    font-size: 14px;
+    line-height: 18px;
+    max-width: 279px;
+    padding-bottom: 20px;
+  }
+
+  .card-wrapper {
+    margin-bottom: 30px;
+  }
+
+  .price-tablet {
+    display: none;
+  }
+
+  .card {
+    font-size: 24px;
+    line-height: 24px;
+    height: 62px;
+  }
+
+  .card::before {
+    font-size: 12px;
+    line-height: 12px;
+    width: 80px;
+    bottom: -12px;
+    text-align: center;
+  }
+
+  .mobile-price {
+    color: #000000;
+    font-size: 14px;
+    line-height: 20px;
+    text-transform: uppercase;
+  }
+
+  .alive-example-content-right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 42px;
+    gap: 32px;
+    padding-bottom: 38px;
+  }
+
+  .slider-wrapper {
+    max-width: 228px;
+    position: static;
+  }
+
+  .was,
+  .became {
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  input[type="range"] {
+    max-width: 84px;
+    background: #ffffff;
+    border-color: var(--special-grey);
+  }
+
+  .mobile-image-cat-slider {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .section-tablet-address {
+    padding: 28px 20px 22px;
+    gap: 12px;
+  }
+
+  .invite-text {
+    font-size: 16px;
+    line-height: 18px;
+  }
+
+  .address {
+    font-size: 14px;
+    line-height: 20px;
+    text-align: left;
+  }
+
+  .address p:first-child {
+    margin-bottom: 0;
+  }
+
+  .section-location {
+    background-image: url("../assets/images/mobile-location-background.png");
+    max-height: 362px;
+  }
+
   .footer {
     flex-direction: column;
+    padding-top: 40px;
+    padding-bottom: 30px;
+    gap: 38px;
+  }
+
+  .social-list {
+    margin-left: 0;
+    gap: 26px;
+  }
+
+  .social-list-image {
+    transform: scale(0.8);
+  }
+
+  .html-academy-logo {
+    display: none;
   }
 }
