@@ -283,6 +283,7 @@
   .mobile-image-cat-slider {
     max-width: 100%;
     margin: 0 auto;
+    display: block;
   }
 
   .section-tablet-address {
@@ -328,5 +329,9 @@
 
   .html-academy-logo {
     display: none;
+  }
+
+  .mobile-html-academy-logo {
+    display: block;
   }
 }

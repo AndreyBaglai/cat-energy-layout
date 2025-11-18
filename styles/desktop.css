@@ -483,3 +483,13 @@ input[type="range"]::-moz-range-thumb {
   justify-content: space-between;
   margin-left: 28px;
 }
+
+.address-wrapper,
+.mobile-price,
+.mobile-image-cat-slider,
+.mobile-html-academy-logo,
+.header-mobile-top,
+.mobile-header-image-background,
+.mobile-header-main-image {
+  display: none;
+}

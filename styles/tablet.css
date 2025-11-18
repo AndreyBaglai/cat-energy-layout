@@ -186,7 +186,10 @@
     background-image: url("../assets/images/tablet-location-background.png");
   }
 
-  .address-wrapper {
+  .address-wrapper,
+  .mobile-price,
+  .mobile-image-cat-slider,
+  .mobile-html-academy-logo {
     display: none;
   }
 }
