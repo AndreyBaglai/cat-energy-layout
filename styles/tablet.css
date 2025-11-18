@@ -1,6 +1,6 @@
 @import url("variables.css");
 
-@media (max-width: 1440px) {
+@media (max-width: 1439px) {
   .header-top {
     padding-top: 24px;
   }

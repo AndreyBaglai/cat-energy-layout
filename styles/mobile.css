@@ -1,6 +1,6 @@
 @import url("variables.css");
 
-@media (max-width: 768px) {
+@media (max-width: 767px) {
   .header {
     padding-left: 0;
     padding-right: 0;
