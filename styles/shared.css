@@ -24,8 +24,9 @@
 
 @media (max-width: 767px) {
   .container {
-    max-width: var(--mobile-container-width);
     padding: var(--mobile-container-padding);
+    min-width: 100%;
+    margin: 0;
   }
 
   .section-title {
